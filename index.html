@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark"><meta name="theme-color" content="#0E1A2A">
 <meta property="og:title" content="Anes Izem – Portfolio">
-<meta property="og:description" content="Créateur de contenu qui se forme à l'analyse de données. Je cherche une alternance ou un stage alterné en data en Île-de-France.">
+<meta property="og:description" content="Créateur de contenu qui se forme à l'analyse de données. Je cherche un stage alterné en data en Île-de-France.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://anesizem.github.io/portfolio/">
 </head>
@@ -500,7 +500,7 @@ html.intro-on .dock{transform:translate(-50%,140%);opacity:0}
 </div>
 <header class="nav wrap" id="nav">
   <a class="brand" href="#accueil" aria-label="Accueil">Anes Izem<i aria-hidden="true"></i></a>
-  <span class="navr"><span class="chip-s"><i aria-hidden="true"></i>Alternance · stage alterné en data</span><button type="button" class="cvbtn" data-cvopen>Mon CV <span aria-hidden="true">↗</span></button></span>
+  <span class="navr"><span class="chip-s"><i aria-hidden="true"></i>Stage alterné en data</span><button type="button" class="cvbtn" data-cvopen>Mon CV <span aria-hidden="true">↗</span></button></span>
 </header>
 <div class="dock" id="dock">
   <button type="button" class="dnote" data-copy>Copier mon email ↗</button>
@@ -647,11 +647,11 @@ html.intro-on .dock{transform:translate(-50%,140%);opacity:0}
   <section class="sec wrap" id="recherche" style="padding-top:0">
     <div class="head">
       <p class="tag">[ ce que je recherche ]</p>
-      <div><h2>Une alternance ou un stage alterné <em>en data</em>,<br>dès que possible.</h2></div>
+      <div><h2>Un stage alterné <em>en data</em>,<br>dès janvier 2027.</h2></div>
     </div>
     <dl class="want">
       <div><dt class="tag">Poste</dt><dd>Data / Business analyst, BI, reporting<small>ou poste proche (finance, supply chain, digital), avec l'analytics engineering en ligne de mire</small></dd></div>
-      <div><dt class="tag">Rythme</dt><dd>1 semaine école / 1 semaine entreprise<small>en alternance, ou en stage alterné de janvier à juin 2027 puis temps plein en juillet et août</small></dd></div>
+      <div><dt class="tag">Rythme</dt><dd>1 semaine école / 1 semaine entreprise<small>en stage alterné de janvier à juin 2027 (début possible plus tôt), puis temps plein en juillet et août</small></dd></div>
       <div><dt class="tag">Lieu</dt><dd>Toute l'Île-de-France<small>permis B, véhiculé</small></dd></div>
       <div><dt class="tag">Début</dt><dd>Dès que possible</dd></div>
     </dl>
@@ -827,7 +827,7 @@ html.intro-on .dock{transform:translate(-50%,140%);opacity:0}
   <div class="inner wrap">
     <p class="tag">[ prochaine étape ]</p>
     <h2>Le prochain signal,<br>c'est <em>votre</em> message.</h2>
-    <p class="status"><i aria-hidden="true"></i>Je cherche une alternance ou un stage alterné en data ou sur un poste proche (1 semaine école, 1 semaine entreprise), en Île-de-France, dès que possible.</p>
+    <p class="status"><i aria-hidden="true"></i>Je cherche un stage alterné en data ou sur un poste proche (1 semaine école, 1 semaine entreprise de janvier à juin 2027, puis temps plein en juillet et août), en Île-de-France.</p>
     <div class="reach">
       <div><span class="tag">Email</span><span class="val" id="email">anes.izem.pro@gmail.com</span><button type="button" class="copy" data-copy>Copier</button></div>
       <div><span class="tag">CV</span><button type="button" class="cvlink" data-cvopen>Voir mon CV ↗</button></div>
@@ -840,7 +840,7 @@ html.intro-on .dock{transform:translate(-50%,140%);opacity:0}
 
 <dialog id="cvd" aria-label="CV d'Anes Izem">
   <div class="cvsheet" data-lenis-prevent>
-    <div class="cvtop"><span class="tag">CV · Anes Izem · alternance ou stage alterné en data</span><span class="cvact"><a class="cvdl" href="CV_Anes_Izem.pdf" download>Télécharger le PDF ↓</a><button type="button" class="x" id="cv-x">Fermer ✕</button></span></div>
+    <div class="cvtop"><span class="tag">CV · Anes Izem · stage alterné en data</span><span class="cvact"><a class="cvdl" href="CV_Anes_Izem.pdf" download>Télécharger le PDF ↓</a><button type="button" class="x" id="cv-x">Fermer ✕</button></span></div>
     <canvas id="cvcanvas" style="width:100%;height:auto;display:block;background:#fff" role="img" aria-label="CV d'Anes Izem"></canvas>
   </div>
 </dialog>
@@ -1189,7 +1189,7 @@ var io=new IntersectionObserver(function(es){es.forEach(function(en){if(!en.isIn
 $$(".roll[data-v]").forEach(function(r){if(RM)$$(".dg",r).forEach(function(d){d.firstChild.style.transform="translateY(-"+d.dataset.d+"em)"});else io.observe(r)});
 
 /* ligne « en ce moment » */
-var TK=["J'apprends <b>SQL</b>","J'apprends <b>Python</b>","J'apprends <b>Power BI</b>","Je publie <b>mon propre contenu</b>","Je cherche <b>une alternance</b>"],tkEl=$("#tk"),tki=0;
+var TK=["J'apprends <b>SQL</b>","J'apprends <b>Python</b>","J'apprends <b>Power BI</b>","Je publie <b>mon propre contenu</b>","Je cherche <b>un stage alterné</b>"],tkEl=$("#tk"),tki=0;
 TK.forEach(function(x,i){var s=document.createElement("span");s.innerHTML=x;s.style.transform=i?"translateY(110%)":"none";s.style.opacity=i?0:1;tkEl.appendChild(s)});
 var tks=$$("span",tkEl);
 if(!RM)setInterval(function(){var a=tks[tki];tki=(tki+1)%tks.length;var b=tks[tki];a.style.transform="translateY(-110%)";a.style.opacity=0;b.style.transition="none";b.style.transform="translateY(110%)";b.offsetHeight;b.style.transition="";b.style.transform="none";b.style.opacity=1},2600);
@@ -1227,6 +1227,6 @@ acc=(dy>0)===(acc>0)?acc+dy:dy;if(acc>40)d.classList.add("tuck");else if(acc<-24
 </script>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
-<script>(function(){if(!window.pdfjsLib)return;pdfjsLib.GlobalWorkerOptions.workerSrc="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";var done=false;function r(){if(done)return;done=true;pdfjsLib.getDocument("CV_Anes_Izem.pdf?v=2").promise.then(function(doc){return doc.getPage(1)}).then(function(p){var c=document.getElementById("cvcanvas");if(!c)return;var vp=p.getViewport({scale:2});c.width=vp.width;c.height=vp.height;p.render({canvasContext:c.getContext("2d"),viewport:vp})}).catch(function(){done=false})}document.addEventListener("click",function(e){if(e.target.closest&&e.target.closest("[data-cvopen]"))r()});setTimeout(r,2500)})();</script>
+<script>(function(){if(!window.pdfjsLib)return;pdfjsLib.GlobalWorkerOptions.workerSrc="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";var done=false;function r(){if(done)return;done=true;pdfjsLib.getDocument("CV_Anes_Izem.pdf?v=3").promise.then(function(doc){return doc.getPage(1)}).then(function(p){var c=document.getElementById("cvcanvas");if(!c)return;var vp=p.getViewport({scale:2});c.width=vp.width;c.height=vp.height;p.render({canvasContext:c.getContext("2d"),viewport:vp})}).catch(function(){done=false})}document.addEventListener("click",function(e){if(e.target.closest&&e.target.closest("[data-cvopen]"))r()});setTimeout(r,2500)})();</script>
 </body>
 </html>
